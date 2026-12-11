@@ -54,7 +54,7 @@ class ProfessorMatchingController extends Controller
             );
             return response()->json([
                 'success' => true,
-                'message' => 'Proposal-based professor search completed. No professors saved.',
+                'message' => 'Proposal-based professor search completed. Results are not stored in the database.',
                 'data' => $result,
             ]);
         } catch (ValidationException $e) {

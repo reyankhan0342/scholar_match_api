@@ -1,27 +1,26 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
-
+use App\Http\Controllers\Api\V1\AccountSettingsController;
 use App\Http\Controllers\Api\V1\AuthController;
-use App\Http\Controllers\Api\V1\StudentProfileController;
+use App\Http\Controllers\Api\V1\MyProfileController;
+use App\Http\Controllers\Api\V1\OpenAiChatController;
+use App\Http\Controllers\Api\V1\ProfessorMatchingController;
+use App\Http\Controllers\Api\V1\StudentCvController;
 use App\Http\Controllers\Api\V1\StudentEducationController;
 use App\Http\Controllers\Api\V1\StudentEducationDocumentController;
+use App\Http\Controllers\Api\V1\StudentProfileController;
 use App\Http\Controllers\Api\V1\StudentResearchProfileController;
 use App\Http\Controllers\Api\V1\StudentResearchProposalController;
 use App\Http\Controllers\Api\V1\StudentResearchProposalDocumentController;
-use App\Http\Controllers\Api\V1\StudentCvController;
-use App\Http\Controllers\Api\V1\MyProfileController;
-use App\Http\Controllers\Api\V1\AccountSettingsController;
 use App\Http\Controllers\Api\V1\UniversityController;
-use App\Http\Controllers\Api\V1\ProfessorMatchingController;
-use App\Http\Controllers\Api\V1\OpenAiChatController;
+use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
 | ScholarMatch MVP API
 |--------------------------------------------------------------------------
 | Auth, email OTP, profile, education, research proposals, CV,
-| university directory, OpenAI chat and proposal-based professor matching.
+| university directory, AI chat and proposal-based professor matching.
 | Professor matching results are not saved by these routes.
 */
 
@@ -168,16 +167,16 @@ Route::prefix('v1')->group(function () {
         Route::put('/account/password', [AccountSettingsController::class, 'changePassword'])
             ->middleware('throttle:5,1');
 
-        // OpenAI chat. The API key remains server-side.
+        // AI chat. Provider credentials remain server-side.
         Route::post('/ai/chat', OpenAiChatController::class)
             ->middleware('throttle:10,1');
 
-        // Proposal-based professor discovery using the updated OpenAI service.
+        // Proposal-based professor discovery through the Laravel AI SDK.
         // The endpoint remains unchanged for existing Flutter clients.
         Route::post(
             '/universities/{university}/matching-professors',
             [ProfessorMatchingController::class, 'discover']
-        )->whereNumber('university')->middleware('throttle:3,10');
+        )->whereNumber('university')->middleware('throttle:10,10');
     });
 });
 

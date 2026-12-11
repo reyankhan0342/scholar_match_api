@@ -1,0 +1,101 @@
+﻿id,name,country,website_url,verification_status,notes
+1,Zhejiang University,China,https://www.zju.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+2,Tsinghua University,China,https://www.tsinghua.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+3,Peking University,China,https://www.pku.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+4,Shanghai Jiao Tong University,China,https://www.sjtu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+5,Fudan University,China,https://www.fudan.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+6,University of Science and Technology of China,China,https://www.ustc.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+7,Nanjing University,China,https://www.nju.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+8,Wuhan University,China,https://www.whu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+9,Huazhong University of Science and Technology,China,https://www.hust.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+10,Xi'an Jiaotong University,China,https://www.xjtu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+11,Harbin Institute of Technology,China,https://en.hit.edu.cn/,existing,Already in your database
+12,Beijing Institute of Technology,China,https://www.bit.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+13,Beihang University,China,https://www.buaa.edu.cn/,existing,Already in your database
+14,Tongji University,China,https://www.tongji.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+15,Southeast University,China,https://www.seu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+16,Tianjin University,China,https://www.tju.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+17,Nankai University,China,https://www.nankai.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+18,Sun Yat-sen University,China,https://www.sysu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+19,Sichuan University,China,https://www.scu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+20,Shandong University,China,https://www.sdu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+21,Central South University,China,https://www.csu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+22,South China University of Technology,China,https://www.scut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+23,University of Electronic Science and Technology of China,China,https://www.uestc.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+24,Northwestern Polytechnical University,China,https://www.nwpu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+25,Xidian University,China,https://www.xidian.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+26,Beijing University of Posts and Telecommunications,China,https://www.bupt.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+27,Dalian University of Technology,China,https://www.dlut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+28,Chongqing University,China,https://www.cqu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+29,Hunan University,China,https://www.hnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+30,Jilin University,China,https://www.jlu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+31,Northeastern University,China,https://www.neu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+32,Lanzhou University,China,https://www.lzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+33,Xiamen University,China,https://www.xmu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+34,Shenzhen University,China,https://www.szu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+35,Shanghai University,China,https://www.shu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+36,Soochow University,China,https://www.suda.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+37,Southwest University,China,https://www.swu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+38,Southwest Jiaotong University,China,https://www.swjtu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+39,Beijing Jiaotong University,China,https://www.bjtu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+40,Beijing University of Technology,China,https://www.bjut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+41,University of Science and Technology Beijing,China,https://www.ustb.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+42,Beijing Normal University,China,https://www.bnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+43,East China Normal University,China,https://www.ecnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+44,Central China Normal University,China,https://www.ccnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+45,South China Normal University,China,https://www.scnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+46,Northeast Normal University,China,https://www.nenu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+47,Hunan Normal University,China,https://www.hunnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+48,Nanjing Normal University,China,https://www.njnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+49,Shaanxi Normal University,China,https://www.snnu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+50,Jiangsu University,China,https://www.ujs.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+51,Zhejiang University of Technology,China,https://www.zjut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+52,Hangzhou Dianzi University,China,https://www.hdu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+53,Nanjing University of Aeronautics and Astronautics,China,https://www.nuaa.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+54,Nanjing University of Science and Technology,China,https://www.njust.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+55,Nanjing University of Posts and Telecommunications,China,https://www.njupt.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+56,Chongqing University of Posts and Telecommunications,China,https://www.cqupt.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+57,Xi'an University of Posts and Telecommunications,China,https://www.xupt.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+58,Guilin University of Electronic Technology,China,https://www.guet.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+59,Chengdu University of Information Technology,China,https://www.cuit.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+60,Guangdong University of Technology,China,https://www.gdut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+61,Wuhan University of Technology,China,https://www.wut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+62,Hefei University of Technology,China,https://www.hfut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+63,Harbin Engineering University,China,https://www.hrbeu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+64,China University of Mining and Technology,China,https://www.cumt.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+65,China University of Petroleum (East China),China,https://www.upc.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+66,China University of Petroleum (Beijing),China,https://www.cup.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+67,China University of Geosciences (Wuhan),China,https://www.cug.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+68,China University of Geosciences (Beijing),China,https://www.cugb.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+69,North China Electric Power University,China,https://www.ncepu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+70,Beijing University of Chemical Technology,China,https://www.buct.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+71,ShanghaiTech University,China,https://www.shanghaitech.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+72,Southern University of Science and Technology,China,https://www.sustech.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+73,University of Chinese Academy of Sciences,China,https://www.ucas.ac.cn/,needs_verification,Candidate institutional domain; check official university website before import
+74,Zhengzhou University,China,https://www.zzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+75,Henan University,China,https://www.henu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+76,Anhui University,China,https://www.ahu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+77,Fuzhou University,China,https://www.fzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+78,Nanchang University,China,https://www.ncu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+79,Guangxi University,China,https://www.gxu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+80,Yunnan University,China,https://www.ynu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+81,Guizhou University,China,https://www.gzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+82,Hainan University,China,https://www.hainanu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+83,Ningxia University,China,https://www.nxu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+84,Xinjiang University,China,https://www.xju.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+85,Inner Mongolia University,China,https://www.imu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+86,Qinghai University,China,https://www.qhu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+87,Hebei University,China,https://www.hbu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+88,Hebei University of Technology,China,https://www.hebut.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+89,Shanxi University,China,https://www.sxu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+90,Taiyuan University of Technology,China,https://www.tyut.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+91,Kunming University of Science and Technology,China,https://www.kmust.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+92,Qingdao University,China,https://www.qdu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+93,Qingdao University of Science and Technology,China,https://www.qust.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+94,Ningbo University,China,https://www.nbu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+95,Wenzhou University,China,https://www.wzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+96,Yangzhou University,China,https://www.yzu.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+97,Chang'an University,China,https://www.chd.edu.cn/,needs_verification,Candidate institutional domain; check official university website before import
+98,Jinan University,China,https://www.jnu.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+99,Jiangnan University,China,https://www.jiangnan.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production
+100,Shandong University of Science and Technology,China,https://www.sdust.edu.cn/,reference_supported,Domain identified in public institutional directory; verify before production

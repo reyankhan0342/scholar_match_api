@@ -48,16 +48,25 @@ GOOGLE_OAUTH_REDIRECT_URI=https://api.yourdomain.com/api/v1/gmail/callback
 
 Google's sensitive Gmail scopes may require consent-screen verification before public deployment. A stable HTTPS hostname is necessary for normal web OAuth callbacks. A short-lived loopback URL or an expiring temporary tunnel is not a production solution.
 
-### Optional AI email drafting
+### AI features (Laravel AI SDK)
 
-To enable opt-in drafts, configure:
+To enable authenticated AI chat and professor matching, configure:
 
 ```dotenv
+AI_PROVIDER=openai
 OPENAI_API_KEY=YOUR_SERVER_SIDE_API_KEY
-SCHOLARMATCH_AI_MODEL=gpt-4.1-mini
+OPENAI_MODEL=gpt-4.1-mini
+OPENAI_STORE=false
+AI_TIMEOUT=100
+AI_MAX_STEPS=6
+AI_CHAT_MAX_TOKENS=1000
+AI_PROFESSOR_MAX_TOKENS=3600
+AI_WEB_SEARCH_MAX=3
+AI_WEB_SEARCH_DOMAINS=
+AI_DATABASE_SEARCH_MAX_RESULTS=5
 ```
 
-Requires a separate paid API account. The student explicitly chooses Generate, and the server shares only student name and user-entered professor, university, research topic and goal for a draft. No CV or password is sent. `store=false`; drafts are not emailed unless the user explicitly presses Send. Human review is essential.
+Requires a separate paid API account. `OPENAI_API_KEY` stays on the server. Provider, model, timeout, output limits, tool-step, database-search, and web-search limits are configurable through these environment variables. `OPENAI_STORE=false` prevents provider-side response storage. Professor matching sends proposal research data and the selected university to the configured provider; it does not send CV or password data, and results are not saved.
 
 ### Security and behavior
 

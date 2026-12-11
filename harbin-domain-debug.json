@@ -1,0 +1,3 @@
+
+
+{"success":true,"message":"Proposal-based professor search completed. No professors saved.","data":{"university":{"id":11,"name":"Harbin Institute of Technology","country":"China"},"proposal":{"id":6,"title":"AI-Based Cybersecurity Threat Detection and Intrusion Prevention in Cloud Computing Environments"},"matching_basis":"research_proposal_only","provider":"openai","count":0,"coverage_note":"Limited coverage due to the specificity of the research proposal and the availability of matching faculty profiles. AI results require manual verification using official source links.","professors":[],"stored_in_database":false}}
