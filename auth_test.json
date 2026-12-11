@@ -1,0 +1,3 @@
+
+
+{"success":true,"message":"User profile retrieved successfully.","data":{"user":{"id":1,"name":"Test Student","email":"student1@example.com"}}}
